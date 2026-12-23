@@ -1,8 +1,8 @@
-# Subtitle Film
+# Bilingual Subtitles
 
 A bilingual (English and Vietnamese) subtitle viewer for learning English from films.
 
-**Open the app:** [phihung0131.github.io/subtitle-film](https://phihung0131.github.io/subtitle-film/)
+**Open the app:** [phihung0131.github.io/bilingual-subtitles](https://phihung0131.github.io/bilingual-subtitles/)
 
 ## Web app
 
