@@ -1,29 +1,31 @@
-# subtitle-film
+# Subtitle Film
 
-Xem phụ đề song ngữ để học tiếng Anh.
+A bilingual (English and Vietnamese) subtitle viewer for learning English from films.
 
-## Web
+**Open the app:** [phihung0131.github.io/subtitle-film](https://phihung0131.github.io/subtitle-film/)
 
-Mở `index.html` hoặc bản GitHub Pages, rồi bấm **Mở file JSON** (hoặc kéo thả).
+## Web app
 
-- Chọn lại các file đã mở ngay trên web (lưu trong trình duyệt).
-- Tìm kiếm, ẩn tiếng Anh / tiếng Việt (bấm vào câu để hiện).
-- Nghe phát âm, đánh dấu ★ câu cần ôn.
+Open the app, or `index.html` locally, then choose a JSON file or drag one in.
 
-Định dạng file:
+- Reopen earlier files, which are saved in your browser
+- Search, and hide English or Vietnamese lines (click a line to reveal it)
+- Listen to the pronunciation, and star lines to review
+
+File format:
 
 ```json
 [{ "idx": 1, "src": "Hello.", "tr": "Xin chào." }]
 ```
 
-## Thêm phim vào web
+To add a film to the site, put its JSON file in `data/`, add the file name to `data/index.json`, then commit and push.
 
-Chép file JSON vào `data/`, thêm tên file vào `data/index.json`, rồi commit và push.
+## Browser extension (Chrome, Edge)
 
-## Extension (Chrome / Edge)
+The extension downloads subtitles from a page that lists them.
 
-1. Mở `chrome://extensions`, bật **Developer mode**.
-2. Bấm **Load unpacked**, chọn thư mục `extension`.
-3. Mở trang có danh sách phụ đề, bấm icon extension rồi **Tải phụ đề**.
+1. Open `chrome://extensions` and turn on **Developer mode**.
+2. Click **Load unpacked** and select the `extension` folder.
+3. Open the page with the subtitles, click the extension icon, then click **Tải phụ đề** (Download subtitles).
 
-Giữ tùy chọn **Hỏi nơi lưu** để chọn thư mục lưu file.
+Keep **Hỏi nơi lưu** (Ask where to save) on to choose the folder.
